@@ -1,0 +1,25 @@
+# --- PowerShell / 開発環境 ---
+# VS Code のユーザー設定
+.vscode/
+
+# ログファイルと一時ファイル
+*.log
+*.tmp
+*.temp
+
+# Windows システムファイル
+Thumbs.db
+desktop.ini
+
+# --- プロジェクト固有の除外 ---
+/data/
+/instructions/
+
+# テスト用の一時フォルダ
+/test1/
+
+# 生成される作業用ファイル
+Files.xlsx
+
+# 環境変数や秘密情報
+.env
